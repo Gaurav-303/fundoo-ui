@@ -1,0 +1,71 @@
+<form class="register-wrapper"
+      [formGroup]="registerForm"
+      (ngSubmit)="register()">
+
+  <div class="register-card">
+
+    <!-- LEFT SIDE -->
+    <div class="form-section">
+
+      <img src="assets/images/google-logo.png" class="google-logo" />
+
+      <h1>Create your Google Account</h1>
+
+      <div class="row">
+        <input type="text"
+               placeholder="First name*"
+               formControlName="firstName" />
+
+        <input type="text"
+               placeholder="Last name*"
+               formControlName="lastName" />
+      </div>
+
+      <input type="email"
+             placeholder="Email*"
+             class="full"
+             formControlName="email" />
+
+      <p class="hint">You can use letters, numbers & periods</p>
+
+      <a class="link">Use my current email instead</a>
+
+      <div class="row">
+        <input type="password"
+               placeholder="Password*"
+               formControlName="password" />
+
+        <input type="password"
+               placeholder="Confirm*"
+               formControlName="confirmPassword" />
+      </div>
+
+      <p class="hint">
+        Use 8 or more characters with a mix of letters, numbers & symbols
+      </p>
+
+      <div class="checkbox">
+        <input type="checkbox" id="show" />
+        <label for="show">Show password</label>
+      </div>
+
+      <div class="actions">
+        <a routerLink="/login" class="link">Sign in instead</a>
+
+        <!-- 🔥 IMPORTANT BUTTON -->
+        <button type="submit" class="next-btn">
+          Next
+        </button>
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="info-section">
+      <img src="assets/images/google-account.png"
+           class="illustration" />
+      <p>One account. All of Google working for you.</p>
+    </div>
+
+  </div>
+</form>

@@ -1,0 +1,58 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #fff;
+  border-right: 1px solid #ddd;
+  padding: 10px;
+}
+
+.logo {
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+  .sidebar li.active,
+  .sidebar li:hover {
+    background: #feefc3;
+  }
+
+/* Main */
+.main {
+  flex: 1;
+  background: #f8f9fa;
+}
+
+/* Top bar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+  .topbar input {
+    width: 300px;
+    padding: 8px;
+  }
+
+/* Content */
+.content {
+  padding: 20px;
+}

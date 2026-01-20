@@ -1,0 +1,42 @@
+<form class="login-wrapper"
+      [formGroup]="loginForm"
+      (ngSubmit)="login()">
+
+  <div class="login-card">
+
+    <img src="assets/images/google-logo.png"
+         class="google-logo" />
+
+    <h2 class="title">Login</h2>
+    <p class="subtitle">Use your Google Account</p>
+
+    <!-- EMAIL -->
+    <input type="text"
+           placeholder="Email or phone"
+           formControlName="email" />
+
+    <!-- PASSWORD -->
+    <input type="password"
+           placeholder="Password"
+           formControlName="password" />
+
+    <a class="forgot"
+       routerLink="/forgot-password">
+      Forgot password?
+    </a>
+
+    <div class="actions">
+      <a class="create"
+         routerLink="/register">
+        Create account
+      </a>
+
+      <!-- 🔥 IMPORTANT -->
+      <button type="submit"
+              class="login-btn">
+        Login
+      </button>
+    </div>
+
+  </div>
+</form>
